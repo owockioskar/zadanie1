@@ -8,3 +8,4 @@
 - `git merge`: Scalanie zmian z jednej gałęzi do drugiej.
 - `git pull`: Pobiera zmiany z zdalnego repozytorium i scala je z lokalną gałęzią.
 - `git push`: Wysyła lokalne commity do zdalnego repozytorium (np. GitHub).Różnica między commit a push: commit zapisuje lokalnie, push wysyła na serwer.
+## Porady
