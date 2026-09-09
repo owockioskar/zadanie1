@@ -1,0 +1,1 @@
+Gałęzie pozwalają na niezależne rozwijanie funkcji bez wpływu na główną kod bazowy (main).
